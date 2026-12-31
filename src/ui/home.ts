@@ -22,7 +22,7 @@ export function showHome(ui: UI, saves: Saves, choose: (w: Way) => void): void {
   ui.clear(); document.body.dataset.screen = 'home'; document.getElementById('hud')!.innerHTML = '';
   const root = el(`<div class="lobby home"><nav><button data-b="help" aria-label="Bantuan">${icon.help}</button><button data-b="sound" aria-label="Suara">${audio.muted ? icon.mute : icon.sound}</button></nav>
     ${titleArt()}<p class="tagline">Mau main di mana?</p>
-    <div class="posts">${card('tv', 'Main di TV', 'Papan di TV, dadu di HP masing-masing')}${card('table', 'Main di iPad', 'Satu layar di meja, main bergantian')}${card('remote', 'Main jarak jauh', 'Beda rumah, satu papan lewat internet')}</div></div>`);
+    <div class="posts">${card('tv', 'Main di TV', 'Papan di TV, dadu di HP masing-masing')}${card('table', 'Main di satu device', 'Satu layar di meja, main bergantian')}${card('remote', 'Main jarak jauh', 'Beda rumah, satu papan lewat internet')}</div></div>`);
   document.getElementById('moment')!.replaceChildren(root);
   for (const w of ['tv', 'table', 'remote'] as const) root.querySelector<HTMLElement>(`[data-b=${w}]`)!.onclick = () => { audio.sfx('card'); choose(w); };
   root.querySelector<HTMLElement>('[data-b=help]')!.onclick = () => ui.help();

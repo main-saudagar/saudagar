@@ -75,7 +75,7 @@ export class App {
   }
   /** Permainan di satu perangkat kembali ke lobinya; jarak jauh dan TV ke layar pembuka. */
   private leave(): void { if (this.net) this.home(); else this.lobby(); }
-  /** Layar pembuka: pilih main di TV, di iPad, atau jarak jauh. */
+  /** Layar pembuka: pilih main di TV, di satu device, atau jarak jauh. */
   home(): void {
     this.offstage(); this.world.show.lobby(CHARS.map((_, i) => i), true);
     const room = this.savedRoom(); const label = (s: GameState | null | undefined) => (s ? `ronde ${s.round}` : null);

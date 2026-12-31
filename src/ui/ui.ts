@@ -71,6 +71,8 @@ export class UI {
 
   constructor() {
     this.root.append(this.hud, this.bar, this.panel, this.drawer, this.plate, this.moment, this.bubble, this.toasts, this.modal);
+    // Tombol bisa menjadi dua baris; papan giliran naik mengikuti tingginya.
+    new ResizeObserver(() => this.root.style.setProperty('--bar', `${this.bar.offsetHeight}px`)).observe(this.bar);
     this.root.addEventListener('click', (e) => { if ((e.target as Element).closest('button')) audio.sfx('click'); });
   }
   face(ch: number, mood: keyof Portraits = 'open', cls = ''): string {

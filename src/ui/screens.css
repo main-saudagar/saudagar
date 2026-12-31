@@ -95,3 +95,32 @@ html .lobby.home h1{top:5.4rem;font-size:min(6.6rem,13.6vw)}html .home .tagline{
 @media (max-height:480px) and (min-aspect-ratio:1/1){.home h1{top:.8rem;font-size:3.4rem}.home .tagline{top:5.1rem;font-size:1.15rem;padding:.05rem 1rem}
 .posts{grid-template-columns:repeat(3,min(21rem,30vw));gap:1.2rem;bottom:max(.8rem,env(safe-area-inset-bottom))}.post .art{height:9.6rem}.post b{font-size:1.55rem}.post small{font-size:1.1rem}.tvset{width:14.4rem;height:8.6rem;margin-left:-7.2rem;top:-1.4rem}.phones{gap:.6rem}.phone{width:4.7rem;height:3.1rem}.phone .face{width:2.5rem}.pad{width:12.4rem;height:9.4rem;margin-left:-6.2rem;top:-1rem}.guest{width:3.5rem;height:3.5rem}.house{width:7.4rem;height:5.4rem}.house>span{width:3.5rem;height:3.5rem}#ui .route{top:-1.2rem}}
 @media (prefers-reduced-motion:reduce){.post{transition:none}}
+
+/* Bermain di HP mendatar: pemain di kolom kiri, tombol di kolom kanan, papan setinggi layar. iPad tidak terkena karena sisi pendeknya di atas 500px. */
+@media (max-height:500px) and (min-aspect-ratio:1/1){html:has(body[data-screen=board]):not([data-phone],[data-tv]){--col:max(13.6rem,138px);--l:max(.6rem,env(safe-area-inset-left));--r:max(.6rem,env(safe-area-inset-right));--nav:calc(88px + 1.1rem);
+&{font-size:clamp(10px,2.9vh,12px)}
+#hud,#hud.many{inset:.6rem 0 auto;display:block}
+#hud .players,#hud.many .players{position:absolute;left:var(--l);top:0;width:var(--col);display:grid;grid-template-columns:100%;gap:.55rem}
+#hud .player{--m:3.7rem;padding-top:.3rem}#hud .player.on,#hud.many .player.on{transform:none}#hud .name{font-size:1rem;line-height:1.35rem}#hud .cash{--max:1.2rem;line-height:1.6rem}#hud .pips{height:.8rem;padding-bottom:.3rem}
+#hud.many .players{gap:.3rem}#hud.many .player{--m:2.9rem}#hud.many .pips{display:none}#hud.many .cash{--max:1.05rem;line-height:1.35rem}#hud.many .name{line-height:1.3rem}
+#hud .tag{top:-.35rem;font-size:.75rem}#hud .tag.dead{top:auto}#hud .tag.jail{top:auto;bottom:-.3rem}
+#hud .round,#hud.many .round{position:absolute;right:calc(var(--r) + var(--col) - 44px);top:0;width:44px;height:44px;box-shadow:inset 0 0 0 .18rem var(--paper),inset 0 0 0 .34rem var(--red),0 .2rem .5rem #12243a4d}.round b{font-size:1.4rem}.round span{font-size:.66rem}
+#hud nav,#hud.many nav{position:absolute;right:var(--r);top:0;width:var(--col);display:grid;grid-template-columns:repeat(3,44px);justify-content:space-between;gap:.4rem 0}#hud nav button{width:44px;height:44px}#hud nav button:first-child{grid-column:2}
+#turn,#bar:empty~#turn{left:auto;right:var(--r);top:var(--nav);bottom:auto;transform:none;width:var(--col);gap:.5rem;padding:.35rem .6rem .35rem .4rem;white-space:normal;box-shadow:inset 0 0 0 .2rem var(--turn),0 .3rem .7rem #12243a66}
+#turn .face{width:2.6rem;height:2.6rem}#turn>div{min-width:0}#turn b{font-size:1.1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#turn small{font-size:.9rem;line-height:1.1;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#bar{left:auto;right:var(--r);top:calc(var(--nav) + 4.6rem);bottom:auto;width:var(--col);gap:.45rem}
+#bar .act{flex:1 1 30%;min-width:0;min-height:44px;flex-direction:column;justify-content:center;gap:.1rem;padding:.25rem .2rem;font-size:1rem;text-align:center}#bar .act i{font-size:1.1rem;margin:0}#bar .act:not(.main) small{display:none}
+#bar .act.main{flex:1 1 100%;padding:.7rem .9rem .95rem;gap:.35rem}#bar .act.main i{font-size:1.9rem}#bar .act.main i::after{display:none}#bar .act.main b{font-size:1.4rem}#bar .act.main small{font-size:.92rem;line-height:1.15}
+#bar:has([data-act=payjail]) .main i{display:none}#bar :is([data-act=payjail],[data-act=jailcard]){flex-basis:45%}
+#panel{inset:.6rem var(--r) .6rem var(--l)}#drawer{top:.6rem;right:var(--r);bottom:.6rem}#ui.drawer-open #bar,#ui.drawer-open #turn{display:none}
+/* Kartu petak direbahkan: nama dan gambar di kiri, isi dan tombol di kanan. */
+.card:has(>.hero){display:grid;grid-template-columns:17rem 1fr;width:46rem}.card>.asks{grid-column:1/-1}.card>.hero{flex-direction:column;align-items:stretch;justify-content:center;gap:.9rem;padding:.6rem 0 1.6rem 1.1rem}.hero>div:first-child{flex:none}.hero h2{font-size:min(2rem,calc(15rem/var(--w)))}.card>.hero .pop{width:100%;height:9.6rem}.pop>canvas{width:16rem;height:16rem}
+.card>.hero~.body{padding:.7rem 1.1rem .8rem}.body .btn.big{min-height:44px;font-size:1.2rem;padding:.3rem .6rem}.body .btn.big small{font-size:.95rem;margin-top:0}.body .row{margin-top:.6rem}.growth{margin:0 0 .5rem}.growth>div:not(.to){padding:.2rem .3rem .3rem}.growth b{font-size:1.2rem}.growth span{min-height:1.6rem}.body>h3{margin-bottom:.3rem}.counts{margin-bottom:.5rem}.counts button{min-height:44px;padding:.2rem}.counts b{font-size:1.5rem}.deal{margin-bottom:.4rem}.deal>div{padding:.2rem .5rem .3rem}.deal b{font-size:1.5rem}
+.cardshow{gap:.8rem}.flip{margin-top:1.2rem}.pic{height:10.5rem}.pic img{height:11.2rem}.flip article{padding-bottom:.8rem}.flip h3{padding-top:.6rem}.flip p{min-height:0}.flip strong{margin-top:.5rem;font-size:1.7rem}
+.travel{margin-bottom:0}#toasts{bottom:1.2rem}#link{top:.6rem}
+}}
+/* Bermain di HP tegak: papan di tengah, papan giliran lebih ringkas. */
+@media (max-width:500px) and (max-aspect-ratio:1/1){html:has(body[data-screen=board]):not([data-phone],[data-tv]){
+#hud .purse svg,#hud.many .purse svg{display:none}#hud .cash,#hud.many .cash{--pad:.9rem}
+#turn{padding:.35rem 1.3rem .35rem .4rem}#turn .face{width:3rem;height:3rem}#turn b{font-size:1.45rem}
+}}

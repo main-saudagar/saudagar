@@ -52,6 +52,7 @@ Aturan utama ada di [ATURAN.md](ATURAN.md). Di bawah ini hanya hal yang tidak di
 - **Landmark 3D tiap kota** (`tools/models/cities.ts`) berputar di kartu beli, muncul besar di bingkai "DIBELI!", lalu berdiri di kaveling kota itu selama ada pemiliknya. Kairo, Rio, Jakarta, Sydney, Paris, dan New York memakai landmark wilayahnya. Pelabuhan, bandara, listrik, dan air memakai modelnya sendiri.
 - **Gerak** memakai pegas dan satu lintasan menyambung per perjalanan (`src/game3d/motion.ts`). Bidak dan mobil punya bayangan sendiri karena peta bayangan tidak dihitung tiap frame.
 - **Panel selalu di kanan,** atau lembar bawah saat layar tegak.
+- **HP** (sisi pendek layar paling besar 500px): mendatar, pemain di kolom kiri dan tombol di kolom kanan supaya papan setinggi layar; tegak, papan dilihat lebih dari atas dan berada di tengah.
 - **iPad:** dimainkan di Safari atau dipasang ke Layar Utama, mendatar maupun tegak. Tombol "Buka di iPad" di lobi menampilkan kode QR alamat komputer di Wi-Fi yang sama.
 - **Baris depan menghadap laut:** kavelingnya berada di antara ubin dan laut, seperti di referensi. Baris lain di luar papan.
 - **Lemparan dadu direkam lebih dulu sedikit demi sedikit** saat permainan berjalan, lalu diputar ke arah ayunan pemain, supaya gambar tidak membeku saat dadu dilepas. Komputer juga mengocok dadunya selagi nampan terangkat.
@@ -59,7 +60,7 @@ Aturan utama ada di [ATURAN.md](ATURAN.md). Di bawah ini hanya hal yang tidak di
 - **Landmark di kartu berdiri di depan prangko** dan yang tinggi menjulang keluar dari bingkai kartu.
 - **Bidak dan bangunan dicondongkan ke kamera** supaya wajah dan fasad terlihat dari atas. Di kamera sisipan posisinya kembali tegak.
 - **Bidak lain disembunyikan di kamera sisipan** bila terlalu dekat dengan pusat perhatian.
-- **Layar pembuka** memilih cara main lewat tiga kartu pos: di TV, di iPad (langsung ke lobi), dan jarak jauh. Permainan tersimpan disebut di kartunya. Keluar dari ruang TV atau jarak jauh kembali ke sini; permainan di satu perangkat kembali ke lobi.
+- **Layar pembuka** memilih cara main lewat tiga kartu pos: di TV, di satu device (langsung ke lobi), dan jarak jauh. Permainan tersimpan disebut di kartunya. Keluar dari ruang TV atau jarak jauh kembali ke sini; permainan di satu perangkat kembali ke lobi.
 - **Layar TV hanya menonton.** Tidak ada tombol selama permainan berjalan; hanya **Mulai** di ruang tunggu dan **Main lagi** di layar pemenang. Menyentuh layar memunculkan kode ruang, suara, dan keluar selama 5 detik. Papan di bawah menyebut siapa yang ditunggu dan apa yang sedang ia putuskan; status penjara tertulis merah di kartu pemain. Ukuran kartu dan papan giliran sama dengan permainan biasa, supaya papan permainan mendapat ruang terbesar.
 - **Layar TV hemat daya:** paling banyak 30 gambar per detik (60 selama dadu dikocok dan dilempar), lebar gambar 3D sekitar 1.440 piksel, dan gambar 3D berhenti total 2,5 detik setelah permainan menunggu pilihan pemain.
 - **HP baru menerima hasil setelah animasinya selesai di TV,** supaya hasil dadu tidak bocor lebih dulu.

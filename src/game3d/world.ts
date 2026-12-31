@@ -197,15 +197,17 @@ export class World {
   /** Cari jarak terdekat yang tetap menampilkan seluruh papan di bawah HUD. */
   private fitBoard(aspect: number): void {
     const c = this.camera; c.aspect = aspect;
-    const pitch = THREE.MathUtils.degToRad(aspect > 1.6 ? 49 : aspect > 1 ? 52 : 60);
+    // HP (batasnya sama dengan di screens.css): mendatar, HUD ada di samping papan; tegak, papan dilihat lebih dari atas dan ditaruh di tengah.
+    const phone = !this.bands && Math.min(window.innerWidth, window.innerHeight) <= 500; const upright = phone && aspect < 1;
+    const pitch = THREE.MathUtils.degToRad(upright ? 74 : aspect > 1.6 ? 49 : aspect > 1 ? 52 : 60);
     c.clearViewOffset();
     const pts: THREE.Vector3[] = [];
     for (const x of [-1, 1]) { pts.push(new THREE.Vector3(x * (W / 2 + 0.35), 0, D / 2 + 0.45), new THREE.Vector3(x * (W / 2 + 0.35), 0.4, -D / 2 - 1.6), new THREE.Vector3(x * (W / 2 + 2.1), 0, D / 2 - 3.4)); }
-    const [bottom, top] = this.bands ?? [-0.965, aspect < 1 ? 0.6 : 0.74];
+    const [bottom, top] = this.bands ?? (upright ? [-0.62, 0.56] : [-0.965, phone ? 0.95 : aspect < 1 ? 0.6 : 0.74]); const reach = upright ? 25 : 9;
     let best = 90; let look = 0;
     for (let dist = 24; dist < 90; dist += 0.25) {
       const fits: number[] = [];
-      for (let z = -9; z <= 9; z += 0.1) {
+      for (let z = -reach; z <= reach; z += 0.1) {
         c.position.set(0, Math.sin(pitch) * dist, Math.cos(pitch) * dist + z); c.lookAt(0, 0, z); c.updateMatrixWorld(); c.updateProjectionMatrix();
         if (pts.every((p) => { const q = p.clone().project(c); return Math.abs(q.x) < 0.985 && q.y > bottom && q.y < top; })) fits.push(z);
       }

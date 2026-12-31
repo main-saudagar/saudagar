@@ -7,7 +7,7 @@ npm install
 npm run dev       # main di http://localhost:5173
 npm test          # aturan, dadu, simulasi 1.000 Cepat + 1.000 Klasik
 npm run build     # hasil di dist/
-npm run ipad      # build lalu sajikan di Wi-Fi; "Main di iPad", lalu "Buka di iPad" untuk kode QR
+npm run ipad      # build lalu sajikan di Wi-Fi; "Main di satu device", lalu "Buka di iPad" untuk kode QR
 npm run e2e       # alur di Chrome dan iPad/WebKit (setelah build); proyek "jarak-jauh" butuh internet
 npm run papan     # potret ulang papan untuk kartu di layar pembuka (setelah build, bila rupa papan berubah)
 npm run models    # buat ulang model GLB
@@ -16,7 +16,7 @@ npm run faces     # potret ulang wajah tokoh untuk halaman HP (setelah build, bi
 
 ## Main di iPad
 
-1. Jalankan `npm run ipad`, buka http://localhost:4173, tekan **Main di iPad**, lalu **Buka di iPad** di lobi.
+1. Jalankan `npm run ipad`, buka http://localhost:4173, tekan **Main di satu device**, lalu **Buka di iPad** di lobi.
 2. Sambungkan iPad ke Wi-Fi yang sama dan pindai kode QR-nya. Jika Windows bertanya soal firewall, izinkan jaringan privat.
 3. Di Safari, ketuk **Bagikan**, lalu **Tambah ke Layar Utama** supaya tampil layar penuh.
 
