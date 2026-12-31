@@ -1,0 +1,628 @@
+{
+  "models": [
+    {
+      "id": "char_ratna",
+      "file": "models/char_ratna.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_togar",
+      "file": "models/char_togar.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_sekar",
+      "file": "models/char_sekar.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_wayan",
+      "file": "models/char_wayan.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_mince",
+      "file": "models/char_mince.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_ujang",
+      "file": "models/char_ujang.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_lela",
+      "file": "models/char_lela.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "char_bimo",
+      "file": "models/char_bimo.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "house",
+      "file": "models/house.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "hotel",
+      "file": "models/hotel.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_afrika",
+      "file": "models/landmark_afrika.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_amsel",
+      "file": "models/landmark_amsel.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_asean",
+      "file": "models/landmark_asean.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_asiabarat",
+      "file": "models/landmark_asiabarat.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_oseania",
+      "file": "models/landmark_oseania.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_astim",
+      "file": "models/landmark_astim.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_eropa",
+      "file": "models/landmark_eropa.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "landmark_amut",
+      "file": "models/landmark_amut.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_1",
+      "file": "models/kota_1.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_6",
+      "file": "models/kota_6.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_8",
+      "file": "models/kota_8.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_11",
+      "file": "models/kota_11.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_13",
+      "file": "models/kota_13.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_16",
+      "file": "models/kota_16.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_18",
+      "file": "models/kota_18.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_19",
+      "file": "models/kota_19.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_21",
+      "file": "models/kota_21.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_23",
+      "file": "models/kota_23.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_26",
+      "file": "models/kota_26.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_27",
+      "file": "models/kota_27.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_29",
+      "file": "models/kota_29.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_31",
+      "file": "models/kota_31.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_32",
+      "file": "models/kota_32.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "kota_37",
+      "file": "models/kota_37.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "tree",
+      "file": "models/tree.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "palm",
+      "file": "models/palm.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "car",
+      "file": "models/car.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "tower_a",
+      "file": "models/tower_a.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "tower_b",
+      "file": "models/tower_b.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "tower_c",
+      "file": "models/tower_c.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "police",
+      "file": "models/police.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lamp",
+      "file": "models/lamp.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "sign",
+      "file": "models/sign.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "flag",
+      "file": "models/flag.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "coin",
+      "file": "models/coin.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_kesempatan",
+      "file": "models/lot_kesempatan.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_dana",
+      "file": "models/lot_dana.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_pajak",
+      "file": "models/lot_pajak.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_transport",
+      "file": "models/lot_transport.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_bandara",
+      "file": "models/lot_bandara.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_listrik",
+      "file": "models/lot_listrik.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    },
+    {
+      "id": "lot_air",
+      "file": "models/lot_air.glb",
+      "scale": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "license": "Milik proyek",
+      "source": "tools/build-models.ts"
+    }
+  ]
+}

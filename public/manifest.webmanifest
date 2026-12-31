@@ -1,0 +1,16 @@
+{
+  "name": "SAUDAGAR",
+  "short_name": "Saudagar",
+  "description": "Game papan jual-beli kota dunia untuk 2 sampai 8 pemain.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0f6f9e",
+  "theme_color": "#0f6f9e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "saudagar",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 4173",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "models": "vite-node tools/build-models.ts",
+    "faces": "node tools/faces.mjs",
+    "papan": "node tools/papan.mjs",
+    "ipad": "npm run build && npm run preview"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "gsap": "^3.15.1",
+    "mqtt": "^5.18.1",
+    "qrcode-generator": "^2.0.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-node": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
